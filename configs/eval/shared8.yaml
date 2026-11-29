@@ -1,0 +1,15 @@
+# Prepare manifests/full1000.json with --prepare-only --episodes 1000 first.
+# Two independent inference groups sharing one global episode queue.
+# Model memory must still fit; insufficient memory during load/inference is a runtime error.
+# Worker and replica counts are per group.
+mode: shared
+groups: 2
+gpus: "0-7"
+glee-gpus: "3,7"
+glee-replicas: 2
+flashworld-gpus: "0-2,4-6"
+flashworld-replicas: 3
+nav-gpus: "3,7"
+workers: 8
+episode-manifest: manifests/full1000.json
+output-dir: outputs/full1000_shared8

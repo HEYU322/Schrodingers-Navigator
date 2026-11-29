@@ -1,0 +1,14 @@
+# Prepare manifests/full1000.json with --prepare-only --episodes 1000 first.
+# Estimated per-model VRAM is not enforced as a launch gate.
+# Real model loading still requires sufficient VRAM.
+mode: shared
+groups: 1
+gpus: "0-3"
+glee-gpus: "3"
+glee-replicas: 2
+flashworld-gpus: "0-2"
+flashworld-replicas: 3
+nav-gpus: "3"
+workers: 8
+episode-manifest: manifests/full1000.json
+output-dir: outputs/full1000_shared4
