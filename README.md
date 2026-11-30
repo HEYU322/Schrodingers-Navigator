@@ -2,7 +2,7 @@
 
 **Accepted to CoRL 2026**
 
-[**Project Page**](https://heyu322.github.io/Schrodinger-Navigator.github.io/) · [**Paper (arXiv)**](https://arxiv.org/abs/2512.21201) · [**PDF**](https://arxiv.org/pdf/2512.21201.pdf) · [**Video**](https://heyu322.github.io/Schrodinger-Navigator.github.io/static/videos/supp-optimized.mp4) · [**Code**](https://github.com/HEYU322/Schr-dinger-Navigator)
+[**Project Page**](https://heyu322.github.io/Schrodinger-Navigator.github.io/) · [**Paper (arXiv)**](https://arxiv.org/abs/2512.21201) · [**PDF**](https://arxiv.org/pdf/2512.21201.pdf) · [**Video**](https://heyu322.github.io/Schrodinger-Navigator.github.io/static/videos/supp-optimized.mp4) · [**Code**](https://github.com/HEYU322/Schrodingers-Navigator)
 
 <p align="center">
   <a href="https://heyu322.github.io/Schrodinger-Navigator.github.io/"><img src="https://heyu322.github.io/Schrodinger-Navigator.github.io/static/images/teaser.webp" alt="Schrödinger's Navigator paper teaser" width="900"></a>
